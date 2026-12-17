@@ -1,0 +1,46 @@
+.dashboard {
+    display: flex;
+    flex-direction: row;
+    gap: 22px;
+    min-height: 100dvh;
+    width: 100%;
+    padding: 22px;
+    background: transparent;
+}
+
+.dashboard-content {
+    min-width: 0;
+    width: 100%;
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-gutter: stable;
+}
+
+@media (max-width: 900px) {
+    .dashboard {
+        gap: 16px;
+        padding: 16px;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard {
+        flex-direction: column;
+        min-height: 100dvh;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .dashboard-content {
+        width: 100%;
+        overflow: visible;
+    }
+}
+
+/* Keep the complete dashboard background controlled by the global theme. */
+.dashboard,
+.dashboard-content {
+    background: transparent !important;
+    color: var(--text);
+}
